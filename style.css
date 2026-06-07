@@ -1,0 +1,370 @@
+/* ===== Reset e Configurações Base ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #ff4757 0%, #c92a2a 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    -webkit-touch-callout: none;
+    -webkit-text-size-adjust: 100%;
+    touch-action: manipulation;
+}
+
+/* ===== Container Principal ===== */
+.container {
+    width: 100%;
+    height: 100vh;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    border-radius: 0;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+}
+
+/* ===== Header ===== */
+.header {
+    background: linear-gradient(135deg, #ff4757 0%, #c92a2a 100%);
+    color: white;
+    padding: 24px 20px 20px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.header .subtitle {
+    font-size: 14px;
+    opacity: 0.9;
+    font-weight: 400;
+}
+
+/* ===== Main Content ===== */
+.main-content {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 20px;
+    -webkit-overflow-scrolling: touch;
+    position: relative;
+}
+
+/* Remove scrollbar para iOS */
+.main-content::-webkit-scrollbar {
+    display: none;
+}
+
+/* ===== Card Section ===== */
+.card-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.card {
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    border: 1px solid #e9ecef;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:active {
+    transform: scale(0.98);
+}
+
+.card-icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.card h2 {
+    font-size: 16px;
+    color: #212529;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+.card p {
+    font-size: 13px;
+    color: #6c757d;
+    line-height: 1.4;
+}
+
+/* ===== Action Section ===== */
+.action-section {
+    margin-bottom: 24px;
+}
+
+.action-section h3 {
+    font-size: 16px;
+    color: #212529;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.resource-list {
+    list-style: none;
+}
+
+.resource-item {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #212529;
+}
+
+.resource-item .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    background: linear-gradient(135deg, #ff4757 0%, #c92a2a 100%);
+    color: white;
+    border-radius: 50%;
+    margin-right: 12px;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.resource-item .text {
+    flex: 1;
+}
+
+/* ===== Button Section ===== */
+.button-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.btn {
+    padding: 14px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    touch-action: manipulation;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #ff4757 0%, #c92a2a 100%);
+    color: white;
+    box-shadow: 0 4px 12px rgba(255, 71, 87, 0.4);
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+    box-shadow: 0 2px 6px rgba(255, 71, 87, 0.3);
+}
+
+.btn-secondary {
+    background: #f8f9fa;
+    color: #ff4757;
+    border: 2px solid #ff4757;
+}
+
+.btn-secondary:active {
+    background: #e9ecef;
+    transform: scale(0.98);
+}
+
+/* ===== Footer ===== */
+.footer {
+    background: #f8f9fa;
+    border-top: 1px solid #e9ecef;
+    padding: 12px 20px;
+    text-align: center;
+}
+
+.footer p {
+    font-size: 12px;
+    color: #6c757d;
+}
+
+/* ===== Toast Notification ===== */
+.toast {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: #212529;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    opacity: 0;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    max-width: 300px;
+    text-align: center;
+    pointer-events: none;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* ===== Media Queries ===== */
+/* Para landscape mode */
+@media (max-height: 500px) and (orientation: landscape) {
+    .container {
+        max-height: none;
+    }
+
+    .header {
+        padding: 12px 20px 8px;
+    }
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .header .subtitle {
+        font-size: 12px;
+    }
+
+    .main-content {
+        padding: 10px;
+    }
+
+    .card {
+        padding: 10px;
+    }
+
+    .btn {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+}
+
+/* Tablets e telas maiores */
+@media (min-width: 768px) {
+    .header {
+        padding: 40px 30px;
+    }
+
+    .header h1 {
+        font-size: 36px;
+    }
+
+    .main-content {
+        padding: 30px;
+    }
+
+    .card {
+        padding: 24px;
+    }
+
+    .btn {
+        padding: 18px 28px;
+        font-size: 18px;
+    }
+}
+
+/* Proteção para notch (iPhone X e superior) */
+@supports (padding: max(0px)) {
+    .header {
+        padding-top: max(24px, env(safe-area-inset-top));
+        padding-left: max(20px, env(safe-area-inset-left));
+        padding-right: max(20px, env(safe-area-inset-right));
+    }
+
+    .footer {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+        padding-left: max(20px, env(safe-area-inset-left));
+        padding-right: max(20px, env(safe-area-inset-right));
+    }
+
+    .main-content {
+        padding-left: max(20px, env(safe-area-inset-left));
+        padding-right: max(20px, env(safe-area-inset-right));
+    }
+}
+
+/* ===== Otimizações para Mobile =====*/
+@media (max-width: 480px) {
+    .container {
+        border-radius: 0;
+    }
+
+    .header {
+        padding: 20px 16px 16px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .header .subtitle {
+        font-size: 13px;
+    }
+
+    .main-content {
+        padding: 16px;
+    }
+
+    .card-section {
+        gap: 10px;
+    }
+
+    .card {
+        padding: 14px;
+    }
+
+    .btn {
+        padding: 12px 16px;
+        font-size: 15px;
+        min-height: 48px;
+    }
+
+    .button-section {
+        gap: 8px;
+        margin-bottom: 12px;
+    }
+}

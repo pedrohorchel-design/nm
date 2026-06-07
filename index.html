@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no, maximum-scale=1.0, minimum-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Bem Vinda Minha Ursinha">
+    <meta name="theme-color" content="#ff4757">
+    <title>Bem Vinda Minha Ursinha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Bem Vinda Minha Ursinha</h1>
+            <p class="subtitle">❤️ Especial para você</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Card Section -->
+            <section class="card-section">
+                <div class="card">
+                    <div class="card-icon">🎯</div>
+                    <h2>Objetivo</h2>
+                    <p>Experiência perfeita em mobile</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">📱</div>
+                    <h2>Responsivo</h2>
+                    <p>Otimizado para iPhone 6</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">⚡</div>
+                    <h2>Rápido</h2>
+                    <p>Desempenho excelente</p>
+                </div>
+            </section>
+
+            <!-- Action Section -->
+            <section class="action-section">
+                <h3>Recursos</h3>
+                <ul class="resource-list">
+                    <li class="resource-item">
+                        <span class="icon">✓</span>
+                        <span class="text">Layout responsivo</span>
+                    </li>
+                    <li class="resource-item">
+                        <span class="icon">✓</span>
+                        <span class="text">Touch-friendly</span>
+                    </li>
+                    <li class="resource-item">
+                        <span class="icon">✓</span>
+                        <span class="text">Design moderno</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- CTA Buttons -->
+            <section class="button-section">
+                <button class="btn btn-primary" onclick="handleClick('primary')">
+                    Começar
+                </button>
+                <button class="btn btn-secondary" onclick="handleClick('secondary')">
+                    Saiba Mais
+                </button>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Mobile App. Todos os direitos reservados.</p>
+        </footer>
+
+        <!-- Toast Notification -->
+        <div id="toast" class="toast"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
